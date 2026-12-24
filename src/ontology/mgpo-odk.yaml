@@ -2,7 +2,7 @@ id: mgpo
 title: "Molecular Glyco-Phenotype Ontology"
 github_org: monarch-initiative
 repo: glyco-phenotype-ontology
-report_fail_on: ERROR
+git_main_branch: master
 use_dosdps: TRUE
 dosdp_tools_options: "--obo-prefixes=true"
 namespaces: 
